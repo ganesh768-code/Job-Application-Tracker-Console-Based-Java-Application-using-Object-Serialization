@@ -1,0 +1,17 @@
+# Ignore serialized data file
+jobs.dat
+
+# Eclipse project files
+.project
+.classpath
+.settings/
+
+# Compiled Java class files
+*.class
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
